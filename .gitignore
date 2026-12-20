@@ -1,0 +1,16 @@
+# Llaves de API. NUNCA subir esto.
+.env
+
+# Datos reales del negocio: precios, politicas, telefono de aviso.
+# La version publica (config/marca.json) si se sube.
+config/marca.local.json
+
+# Conversaciones y pedidos reales: traen direcciones y telefonos
+# de clientes. Son datos personales de terceros, no se publican.
+datos/*.db
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
